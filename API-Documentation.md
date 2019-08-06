@@ -45,7 +45,41 @@
 ### 9. shift_project
 ### 10. user_shift_project
 ### 11. libur
+***
+**HTTP METHOD**: GET
+
+**URI**: /libur
+
+**SERVICE**: LiburService
+
+**SERVICE METHOD**: findAll()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengambil seluruh data hari libur
+***
 ### 12. libur_company
+***
+**HTTP METHOD**: GET
+
+**URI**: /libur-company
+
+**SERVICE**: LiburCompanyService
+
+**SERVICE METHOD**: findAll()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengambil seluruh data hari libur relation dengan company
+***
 ### 13. approval
 ### 14. attendee
 ### 15. reporting
