@@ -41,9 +41,141 @@
 ### 5. company_unit_posisi
 ### 6. user_company
 ### 7. shift
+***
+**HTTP METHOD**: GET
+
+**URI**: /shift
+
+**SERVICE**: ShiftService
+
+**SERVICE METHOD**: findAll()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengambil seluruh data Shift
+***
+**HTTP METHOD**: GET/POST/PUT/PATCH/DELETE
+
+**URI**: /shift
+
+**SERVICE**: ShiftService
+
+**SERVICE METHOD**:
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**:
+***
 ### 8. project
+***
+**HTTP METHOD**: GET
+
+**URI**: /project
+
+**SERVICE**: ProjectService
+
+**SERVICE METHOD**: findAll()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengambil seluruh data project
+***
+**HTTP METHOD**: GET/POST/PUT/PATCH/DELETE
+
+**URI**: /project
+
+**SERVICE**: ProjectService
+
+**SERVICE METHOD**:
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**:
+***
 ### 9. shift_project
+***
+**HTTP METHOD**: GET
+
+**URI**: /shift-project
+
+**SERVICE**: ShiftProjectService
+
+**SERVICE METHOD**: findAll()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengambil seluruh data ShiftProject
+***
+**HTTP METHOD**: GET/POST/PUT/PATCH/DELETE
+
+**URI**: /shift-project
+
+**SERVICE**: ShiftProjectService
+
+**SERVICE METHOD**:
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**:
+***
 ### 10. user_shift_project
+***
+**HTTP METHOD**: GET
+
+**URI**: /user-shift-project
+
+**SERVICE**: UserShiftProjectService
+
+**SERVICE METHOD**: findAll()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengambil seluruh data user yang tergabung dalam project
+***
+**HTTP METHOD**: GET/POST/PUT/PATCH/DELETE
+
+**URI**: /user-shift-project
+
+**SERVICE**: UserShiftProjectService
+
+**SERVICE METHOD**:
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**:
+***
 ### 11. libur
 ***
 **HTTP METHOD**: GET
