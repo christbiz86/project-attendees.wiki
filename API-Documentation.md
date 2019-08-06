@@ -194,6 +194,38 @@
 
 **DESC**: Mengambil seluruh data hari libur
 ***
+**HTTP METHOD**: POST
+
+**URI**: /libur
+
+**SERVICE**: LiburService
+
+**SERVICE METHOD**: insertLibur(Libur libur)
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menambahkan data master hari libur
+***
+**HTTP METHOD**: PUT
+
+**URI**: /libur
+
+**SERVICE**: LiburService
+
+**SERVICE METHOD**: updateLibur(Libur libur)
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengedit data master hari libur
+***
 ### 12. libur_company
 ***
 **HTTP METHOD**: GET
@@ -211,6 +243,38 @@
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
 **DESC**: Mengambil seluruh data hari libur relation dengan company
+***
+**HTTP METHOD**: POST
+
+**URI**: /libur-company
+
+**SERVICE**: LiburCompanyService
+
+**SERVICE METHOD**: insertLiburCompany(LiburCompany liburCompany)
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menambahkan data hari libur relation dengan company
+***
+**HTTP METHOD**: DELETE
+
+**URI**: /libur-company/{id}
+
+**SERVICE**: LiburCompanyService
+
+**SERVICE METHOD**: deleteLiburCompany(UUID id)
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menghapus data hari libur relation dengan company
 ***
 ### 13. approval
 ### 14. attendee
