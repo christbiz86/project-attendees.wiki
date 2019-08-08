@@ -4,7 +4,7 @@
 ***
 **HTTP METHOD**: GET
 
-**URI**: /users
+**URI**: /user
 
 **SERVICE**: UserService
 
@@ -18,13 +18,13 @@
 
 **DESC**: Mengambil seluruh data user
 ***
-**HTTP METHOD**: GET/POST/PUT/PATCH/DELETE
+**HTTP METHOD**: POST
 
-**URI**: /users
+**URI**: /user
 
 **SERVICE**: UserService
 
-**SERVICE METHOD**:
+**SERVICE METHOD**: save()
 
 **REQUEST BODY**: screenshot
 
@@ -32,7 +32,39 @@
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
-**DESC**:
+**DESC**: Menambah user baru oleh super admin
+***
+**HTTP METHOD**: PUT
+
+**URI**: /user
+
+**SERVICE**: UserService
+
+**SERVICE METHOD**: update()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengubah data user oleh semua role
+***
+**HTTP METHOD**: DELETE
+
+**URI**: /user
+
+**SERVICE**: UserService
+
+**SERVICE METHOD**: delete()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengubah status menjadi inactive user oleh super admin
 ***
 ### 2. company
 
