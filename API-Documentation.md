@@ -24,7 +24,7 @@
 
 **SERVICE**: UserService
 
-**SERVICE METHOD**: save()
+**SERVICE METHOD**: saveWithTipeUser()
 
 **REQUEST BODY**: screenshot
 
@@ -32,7 +32,7 @@
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
-**DESC**: Menambah user baru oleh super admin
+**DESC**: Menambah user baru beserta tipe user oleh super admin
 ***
 **HTTP METHOD**: PUT
 
@@ -65,6 +65,22 @@
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
 **DESC**: Mengubah status menjadi inactive user oleh super admin
+***
+**HTTP METHOD**: POST
+
+**URI**: /users
+
+**SERVICE**: UserService
+
+**SERVICE METHOD**: saveWithCompanyUnitPosisi()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menambah data user beserta unit, posisi, company, tipe user oleh super admin
 ***
 ### 2. company
 **HTTP METHOD**: POST
