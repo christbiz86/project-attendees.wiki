@@ -309,6 +309,54 @@
 **DESC**: Menghapus data hari libur relation dengan company
 ***
 ### 13. approval
+***
+**HTTP METHOD**: GET
+
+**URI**: /approval
+
+**SERVICE**: ApprovalService
+
+**SERVICE METHOD**: findAll()
+
+**REQUEST BODY**: -
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST
+
+**DESC**: Mengambil seluruh data approval
+***
+**HTTP METHOD**: GET
+
+**URI**: /approval/{status}
+
+**SERVICE**: ApprovalService
+
+**SERVICE METHOD**: findByStatus(String status)
+
+**REQUEST BODY**: -
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST
+
+**DESC**: Mengambil data approval berdasarkan status
+***
+**HTTP METHOD**: POST
+
+**URI**: /approval
+
+**SERVICE**: ApprovalService
+
+**SERVICE METHOD**: insert(Approval approval)
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: Data berhasil disimpan, ...
+
+**STATUS CODE**: 201 CREATED, 400 BAD REQUEST
+
+**DESC**: Menyimpan data approval baru
 ### 14. attendee
 ### 15. reporting
 
