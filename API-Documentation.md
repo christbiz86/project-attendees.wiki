@@ -8,7 +8,7 @@
 
 **SERVICE**: UserService
 
-**SERVICE METHOD**: findAll()
+**SERVICE METHOD**: findByFilter()
 
 **REQUEST BODY**: screenshot
 
@@ -16,7 +16,7 @@
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
-**DESC**: Mengambil seluruh data user
+**DESC**: Mengambil seluruh data user atau berdasarkan filter dari request body
 ***
 **HTTP METHOD**: POST
 
@@ -69,9 +69,169 @@
 ### 2. company
 
 ### 3. unit
+**HTTP METHOD**: POST
+
+**URI**: /unit
+
+**SERVICE**: UnitService
+
+**SERVICE METHOD**: save()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menambah unit baru oleh super admin
+***
+**HTTP METHOD**: GET
+
+**URI**: /unit
+
+**SERVICE**: UnitService
+
+**SERVICE METHOD**: findByFilter()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menampilkan seluruh unit atau berdasarkan filter
+***
+**HTTP METHOD**: DELETE
+
+**URI**: /unit
+
+**SERVICE**: UnitService
+
+**SERVICE METHOD**: delete()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengubah status unit menjadi inactive oleh super admin
+***
 ### 4. posisi
+**HTTP METHOD**: GET
+
+**URI**: /posisi
+
+**SERVICE**: PosisiService
+
+**SERVICE METHOD**: findByFilter()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menampilkan seluruh posisi atau berdasarkan filter
+***
+**HTTP METHOD**: POST
+
+**URI**: /posisi
+
+**SERVICE**: PosisiService
+
+**SERVICE METHOD**: save()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menambah posisi baru oleh super admin
+***
+**HTTP METHOD**: DELETE
+
+**URI**: /posisi
+
+**SERVICE**: PosisiService
+
+**SERVICE METHOD**: delete()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengubah status posisi menjadi inactive oleh super admin
+***
 ### 5. company_unit_posisi
+**HTTP METHOD**: GET
+
+**URI**: /companyunitposisi
+
+**SERVICE**: CompanyUnitPosisiService
+
+**SERVICE METHOD**: findByFilter()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menampilkan seluruh company unit posisi atau berdasarkan filter
+***
+**HTTP METHOD**: POST
+
+**URI**: /companyunitposisi
+
+**SERVICE**: CompanyUnitPosisiService
+
+**SERVICE METHOD**: save()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menambah company unit posisi baru oleh super admin
+***
 ### 6. user_company
+**HTTP METHOD**: GET
+
+**URI**: /usercompany
+
+**SERVICE**: UserCompanyService
+
+**SERVICE METHOD**: findByFilter()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menampilkan seluruh user company atau berdasarkan filter
+***
+**HTTP METHOD**: POST
+
+**URI**: /usercompany
+
+**SERVICE**: UserCompanyService
+
+**SERVICE METHOD**: save()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Menambah user company baru oleh super admin
+***
 ### 7. shift
 ***
 **HTTP METHOD**: GET
