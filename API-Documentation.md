@@ -481,6 +481,22 @@
 
 **DESC**: Mengambil seluruh data hari libur
 ***
+**HTTP METHOD**: GET
+
+**URI**: /libur
+
+**SERVICE**: LiburService
+
+**SERVICE METHOD**: findByFilter(Libur libur)
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengambil seluruh data hari libur menggunakan filter tertentu
+***
 **HTTP METHOD**: POST
 
 **URI**: /libur
@@ -495,7 +511,7 @@
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
-**DESC**: Menambahkan data master hari libur
+**DESC**: Menambahkan satu/beberapa data master hari libur
 ***
 **HTTP METHOD**: PUT
 
@@ -511,7 +527,7 @@
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
-**DESC**: Mengedit data master hari libur
+**DESC**: Mengedit satu/beberapa data master hari libur
 ***
 ### 12. libur_company
 ***
@@ -531,6 +547,22 @@
 
 **DESC**: Mengambil seluruh data hari libur relation dengan company
 ***
+**HTTP METHOD**: GET
+
+**URI**: /libur-company
+
+**SERVICE**: LiburCompanyService
+
+**SERVICE METHOD**: findByFilter(LiburCompany liburCompany)
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengambil seluruh data hari libur relation dengan company menggunakan filter tertentu
+***
 **HTTP METHOD**: POST
 
 **URI**: /libur-company
@@ -545,15 +577,15 @@
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
-**DESC**: Menambahkan data hari libur relation dengan company
+**DESC**: Menambahkan satu/beberapa data hari libur relation dengan company
 ***
-**HTTP METHOD**: DELETE
+**HTTP METHOD**: PUT
 
-**URI**: /libur-company/{id}
+**URI**: /libur-company
 
 **SERVICE**: LiburCompanyService
 
-**SERVICE METHOD**: deleteLiburCompany(UUID id)
+**SERVICE METHOD**: updateLiburCompany(LiburCompany liburCompany)
 
 **REQUEST BODY**: screenshot
 
@@ -561,7 +593,7 @@
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
-**DESC**: Menghapus data hari libur relation dengan company
+**DESC**: Mengedit satu/beberapa data hari libur relation dengan company
 ***
 ### 13. approval
 ***
