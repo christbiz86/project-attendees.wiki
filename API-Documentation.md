@@ -48,7 +48,7 @@
 
 **SERVICE**: ShiftService
 
-**SERVICE METHOD**: findAll()
+**SERVICE METHOD**: getAllShift()
 
 **REQUEST BODY**: screenshot
 
@@ -58,13 +58,29 @@
 
 **DESC**: Mengambil seluruh data Shift
 ***
-**HTTP METHOD**: GET/POST/PUT/PATCH/DELETE
+**HTTP METHOD**: POST
 
 **URI**: /shift
 
 **SERVICE**: ShiftService
 
-**SERVICE METHOD**:
+**SERVICE METHOD**: insertShift()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**:
+***
+**HTTP METHOD**: PUT
+
+**URI**: /shift
+
+**SERVICE**: ShiftService
+
+**SERVICE METHOD**: updateShift()
 
 **REQUEST BODY**: screenshot
 
@@ -82,7 +98,7 @@
 
 **SERVICE**: ProjectService
 
-**SERVICE METHOD**: findAll()
+**SERVICE METHOD**: getAllProject()
 
 **REQUEST BODY**: screenshot
 
@@ -92,13 +108,29 @@
 
 **DESC**: Mengambil seluruh data project
 ***
-**HTTP METHOD**: GET/POST/PUT/PATCH/DELETE
+**HTTP METHOD**: POST
 
 **URI**: /project
 
 **SERVICE**: ProjectService
 
-**SERVICE METHOD**:
+**SERVICE METHOD**: insertProject()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**:
+***
+**HTTP METHOD**: PUT
+
+**URI**: /project
+
+**SERVICE**: ProjectService
+
+**SERVICE METHOD**: updateProject()
 
 **REQUEST BODY**: screenshot
 
