@@ -305,7 +305,7 @@
 
 **SERVICE METHOD**: getAllShift()
 
-**REQUEST BODY**: screenshot
+**REQUEST BODY**: -
 
 **RESPONSE BODY**: screenshot
 
