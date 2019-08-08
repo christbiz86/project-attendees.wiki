@@ -67,7 +67,70 @@
 **DESC**: Mengubah status menjadi inactive user oleh super admin
 ***
 ### 2. company
+**HTTP METHOD**: POST
 
+**URI**: /company
+
+**SERVICE**: CompanyService
+
+**SERVICE METHOD**: save()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mendaftarkan company baru.
+***
+**HTTP METHOD**: PUT
+
+**URI**: /company
+
+**SERVICE**: CompanyService
+
+**SERVICE METHOD**: update()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengupdate company.
+***
+**HTTP METHOD**: GET
+
+**URI**: /companies
+
+**SERVICE**: CompanyService
+
+**SERVICE METHOD**: findAll()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mendapatkan semua data company.
+***
+**HTTP METHOD**: GET
+
+**URI**: /company
+
+**SERVICE**: CompanyService
+
+**SERVICE METHOD**: findByFilter()
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mendapatkan beberapa data company.
+***
 ### 3. unit
 **HTTP METHOD**: POST
 
