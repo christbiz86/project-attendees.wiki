@@ -644,6 +644,23 @@
 **STATUS CODE**: 201 CREATED, 400 BAD REQUEST
 
 **DESC**: Menyimpan data approval baru
+***
+**HTTP METHOD**: PATCH
+
+**URI**: /approval/{status}
+
+**SERVICE**: ApprovalService
+
+**SERVICE METHOD**: proses(Approval approval, User user, String putusan)
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: Data berhasil dirubah, ...
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST
+
+**DESC**: Merubah data approval
+***
 ### 14. attendee
 ### 15. reporting
 
