@@ -15,7 +15,10 @@
 	"password":"agu95699"
         }
 
-**RESPONSE BODY**: screenshot
+**RESPONSE BODY**: {
+    "tokenType": "Bearer",
+    "accessToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZ3VzQGdtYWlsLmNvbSIsImlhdCI6MTU2NTQ5ODYzMCwiZXhwIjoxNTY1NDk4NzE3fQ.lv22FjVYofPgPIDwavzol9kZACdtgNNPB3KHeL7lzf5uUa9fzTjD8_-qBrveKBznQx3TYbvBJqWF0SY7p2qz3w"
+}
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
@@ -32,7 +35,40 @@
 
 **REQUEST BODY**: screenshot
 
-**RESPONSE BODY**: screenshot
+**RESPONSE BODY**: {
+    "id": "c9d679a8-7e11-403a-abe4-bcdaee0ff820",
+    "name": "Agus",
+    "username": "agus@gmail.com",
+    "idCompany": {
+        "id": "9e39aa8b-ca0f-467c-b828-239a7eb090e0",
+        "idCompany": {
+            "id": "b50fc31e-92fb-4cd9-ac2d-059def26d222",
+            "kode": "COM003",
+            "nama": "PT D",
+            "jatahCuti": 20,
+            "toleransiKeterlambatan": 15,
+            "idStatus": {
+                "id": "9916d4e4-2cbf-4569-a631-bfbd7d16b3e7",
+                "status": "Inactive"
+            },
+            "createdAt": "2019-08-11 10:00:24",
+            "updatedAt": null,
+            "createdBy": null,
+            "updatedBy": null
+        },
+        "idUnit": null,
+        "idPosisi": null
+    },
+    "authorities": [
+        {
+            "authority": "Super Admin"
+        }
+    ],
+    "enabled": true,
+    "credentialsNonExpired": true,
+    "accountNonLocked": true,
+    "accountNonExpired": true
+}
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
@@ -47,9 +83,77 @@
 
 **SERVICE METHOD**: findByFilter()
 
-**REQUEST BODY**: screenshot
+**REQUEST BODY**: {
+    "kode": null,
+    "nama": null,
+    "alamat": null,
+    "tglLahir": null,
+    "email": null,
+    "telp": null,
+    "foto": null,
+    "idStatus": {
+        "id": null
+    }
+}
 
-**RESPONSE BODY**: screenshot
+**RESPONSE BODY**: [
+    {
+        "id": "c9d679a8-7e11-403a-abe4-bcdaee0ff820",
+        "kode": "USER003",
+        "nama": "Agus",
+        "alamat": "Magelang",
+        "tglLahir": "1990-08-10",
+        "telp": "000",
+        "email": "agus@gmail.com",
+        "password": "$2a$10$d.vq3NOevCghUHXSKflO4uf.MhS7J7/Nzkj8VPRlWa8WMALI/kjPK",
+        "foto": "foto",
+        "createdAt": "2019-08-11 03:00:24",
+        "updatedAt": null,
+        "createdBy": null,
+        "updatedBy": null,
+        "idStatus": {
+            "id": "1ead5a90-5005-4566-bad3-2ab977acec8f",
+            "status": "Active"
+        }
+    },
+    {
+        "id": "1ce91931-0596-434d-a261-a5f6a5b11eee",
+        "kode": "user007",
+        "nama": "Sule",
+        "alamat": "tgr",
+        "tglLahir": "1995-08-07",
+        "telp": "87612414341",
+        "email": "sule@gmailcom",
+        "password": "$2a$10$waKIv59nqPQ1xYBi9wO56O/e1H0vh3BZxUx6LJR1H9B7w9CZaZ1Jq",
+        "foto": "null",
+        "createdAt": "2019-08-11 04:09:44",
+        "updatedAt": null,
+        "createdBy": {
+            "id": "c9d679a8-7e11-403a-abe4-bcdaee0ff820",
+            "kode": "USER003",
+            "nama": "Agus",
+            "alamat": "Magelang",
+            "tglLahir": "1990-08-10",
+            "telp": "000",
+            "email": "agus@gmail.com",
+            "password": "$2a$10$d.vq3NOevCghUHXSKflO4uf.MhS7J7/Nzkj8VPRlWa8WMALI/kjPK",
+            "foto": "foto",
+            "createdAt": "2019-08-11 03:00:24",
+            "updatedAt": null,
+            "createdBy": null,
+            "updatedBy": null,
+            "idStatus": {
+                "id": "1ead5a90-5005-4566-bad3-2ab977acec8f",
+                "status": "Active"
+            }
+        },
+        "updatedBy": null,
+        "idStatus": {
+            "id": "1ead5a90-5005-4566-bad3-2ab977acec8f",
+            "status": "Active"
+        }
+    }
+]
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
 
