@@ -1,7 +1,41 @@
 # API DOCUMENTATION
 
-### 1. users
+### 1. USERS
 ***
+**HTTP METHOD**: GET
+
+**URI**: /signin
+
+**SERVICE**: -
+
+**SERVICE METHOD**: -
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: login kedalam aplikasi menggunakan email dan password 
+
+***
+**HTTP METHOD**: GET
+
+**URI**: /userloggedin
+
+**SERVICE**: -
+
+**SERVICE METHOD**: -
+
+**REQUEST BODY**: screenshot
+
+**RESPONSE BODY**: screenshot
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Mengambil data user yang sedang Loggin 
+***
+
 **HTTP METHOD**: GET
 
 **URI**: /user
