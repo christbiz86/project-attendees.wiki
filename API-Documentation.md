@@ -10,7 +10,10 @@
 
 **SERVICE METHOD**: -
 
-**REQUEST BODY**: screenshot
+**REQUEST BODY**: {
+	"email":"agus@gmail.com",
+	"password":"agu95699"
+        }
 
 **RESPONSE BODY**: screenshot
 
