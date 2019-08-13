@@ -752,13 +752,13 @@
 
 **DESC**: Mengedit satu/beberapa data hari libur relation dengan company
 ***
-### 13. approval
+### 13. Request
 ***
 **HTTP METHOD**: GET
 
-**URI**: /approval
+**URI**: /request
 
-**SERVICE**: ApprovalService
+**SERVICE**: RequestService
 
 **SERVICE METHOD**: findAll()
 
@@ -768,13 +768,13 @@
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST
 
-**DESC**: Mengambil seluruh data approval
+**DESC**: Mengambil seluruh data request
 ***
 **HTTP METHOD**: GET
 
-**URI**: /approval/{status}
+**URI**: /request/{status}
 
-**SERVICE**: ApprovalService
+**SERVICE**: RequestService
 
 **SERVICE METHOD**: findByStatus(String status)
 
@@ -784,15 +784,15 @@
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST
 
-**DESC**: Mengambil data approval berdasarkan status
+**DESC**: Mengambil data request berdasarkan status
 ***
 **HTTP METHOD**: POST
 
-**URI**: /approval
+**URI**: /request
 
 **SERVICE**: ApprovalService
 
-**SERVICE METHOD**: insert(Approval approval)
+**SERVICE METHOD**: insert(Request request)
 
 **REQUEST BODY**: screenshot
 
@@ -800,15 +800,15 @@
 
 **STATUS CODE**: 201 CREATED, 400 BAD REQUEST
 
-**DESC**: Menyimpan data approval baru
+**DESC**: Menyimpan data request baru
 ***
 **HTTP METHOD**: PATCH
 
-**URI**: /approval/{status}
+**URI**: /request/{status}
 
-**SERVICE**: ApprovalService
+**SERVICE**: RequestService
 
-**SERVICE METHOD**: proses(Approval approval, User user, String putusan)
+**SERVICE METHOD**: proses(Request request, String putusan)
 
 **REQUEST BODY**: screenshot
 
@@ -816,7 +816,7 @@
 
 **STATUS CODE**: 200 OK, 400 BAD REQUEST
 
-**DESC**: Merubah data approval
+**DESC**: Merubah data request
 ***
 ### 14. attendee
 ### 15. reporting
