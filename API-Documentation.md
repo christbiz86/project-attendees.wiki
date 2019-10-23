@@ -819,6 +819,25 @@
 **DESC**: Merubah data request
 ***
 ### 14. attendee
+**HTTP METHOD**: POST
+
+**URI**: /user/absen
+
+**SERVICE**: AttendeeService
+
+**SERVICE METHOD**: saveAbsen(Absen, UserCompany)
+
+**REQUEST BODY**: 
+{
+    "kode":"kode geo-location"
+}
+
+**RESPONSE BODY**: "Berhasil!"
+
+**STATUS CODE**: 200 OK, 400 BAD REQUEST, etc
+
+**DESC**: Melakukan Absen berdasarkan user yang login
+***
 ### 15. reporting
 
 COMPANY
